@@ -58,4 +58,3 @@ document.querySelector('#logout-button').addEventListener('click', async () => {
   localStorage.removeItem('topazionUser');
   window.location.href = 'login.html';
 });
-
